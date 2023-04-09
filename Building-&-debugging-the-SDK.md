@@ -5,7 +5,7 @@ In order to make mods with the SDK, knowledge of C++ is required. You will also 
 ## 1. Clone the SDK repository with all submodules.
 
 ```shell
-git clone --recurse-submodules https://github.com/OrfeasZ/ZHMModSDK.git
+git clone --recurse-submodules git@github.com:OrfeasZ/ZHMModSDK.git
 ```
 
 ## 2. Opening the SDK project in your IDE.

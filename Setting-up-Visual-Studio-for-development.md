@@ -3,14 +3,14 @@ First of all, install Visual Studio 2022 with the C++ and game development packa
 
 ## 2. Create the `CMakeUserPresets.json` file.
 
-> **Note**
+> **NOTE**
 > This is not needed if you generated a project using the mod generator.
 
 In order to be able to easily build, install, and debug the game with the SDK / your mod, you need to create a `CMakeUserPresets.json` file that points to your game's installation directory. Two sample preset files are provided in this repository as `CMakeUserPreses.json-epic_sample` and `CMakeUserPresets.json-steam_sample` for Epic Games Store and Steam users respectively. Copy one of these files to `CMakeUserPresets.json`, open it, and ensure that `GAME_INSTALL_PATH` is pointing to the directory where your game is installed.
 
 ## 3. Create the `.vs/launch.vs.json` file.
 
-> **Note**
+> **NOTE**
 > This is not needed if you generated a project using the mod generator.
 
 In order to be able to debug the game alongside the SDK / your mod, you must create a launch configuration for Visual Studio. First, create a `.vs` folder in the project folder (if one doesn't already exist). Then, copy one of the sample `launch.vs.json-epic_sample` or `launch.vs.json-steam_sample` files from this repository into `.vs/launch.vs.json` based on your game's platform (don't forget to remove the sample extension). Open the copied file, and ensure that `exe` is pointing to your game's executable.

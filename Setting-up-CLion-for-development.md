@@ -1,5 +1,8 @@
 ## 1. Create the `CMakeUserPresets.json` file.
 
+> **NOTE**
+> This is not needed if you generated a project using the mod generator.
+
 In order to be able to easily build, install, and debug the game with the SDK / your mod, you need to create a `CMakeUserPresets.json` file that points to your game's installation directory. Two sample preset files are provided in this repository as `CMakeUserPreses.json-epic_sample` and `CMakeUserPresets.json-steam_sample` for Epic Games Store and Steam users respectively. Copy one of these files to `CMakeUserPresets.json`, open it, and ensure that `GAME_INSTALL_PATH` is pointing to the directory where your game is installed.
 
 ## 2. Open the project directory in CLion.

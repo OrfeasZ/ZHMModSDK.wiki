@@ -59,8 +59,7 @@ Hooks are generally installed by overriding the `Init()` function of your plugin
 #### 1. Declare the hook in your plugin's header file.
 
 ```cpp
-class MyMod : public IPluginInterface
-{
+class MyMod : public IPluginInterface {
 // ...
     DECLARE_PLUGIN_DETOUR(MyMod, void, OnLoadScene, ZEntitySceneContext*, ZSceneData&);
 };
@@ -69,8 +68,7 @@ class MyMod : public IPluginInterface
 #### 2. Install the hook in your plugin's `Init()` function.
 
 ```cpp
-void MyMod::Init()
-{
+void MyMod::Init() {
     Hooks::ZEntitySceneContext_LoadScene->AddDetour(this, &MyMod::OnLoadScene);
 }
 ```
@@ -78,9 +76,8 @@ void MyMod::Init()
 #### 3. Implement the hook detour function.
 
 ```cpp
-DEFINE_PLUGIN_DETOUR(MyMod, void, OnLoadScene, ZEntitySceneContext* th, ZSceneData& sceneData)
-{
-    Logger::Trace("Loading scene: {}", sceneData.m_sceneName);
+DEFINE_PLUGIN_DETOUR(MyMod, void, OnLoadScene, ZEntitySceneContext* th, ZSceneData& p_SceneData) {
+    Logger::Trace("Loading scene: {}", p_SceneData.m_sceneName);
     return HookResult<void>(HookAction::Continue());
 }
 ```
@@ -90,7 +87,7 @@ From within this function you can control the flow of the original function. You
 The `DEFINE_PLUGIN_DETOUR` macro will automatically provide an additional `p_Hook` parameter that can be used to call the original function. For example, to call the original function you can do the following:
 
 ```cpp
-p_Hook->CallOriginal(th, sceneData);
+p_Hook->CallOriginal(th, p_SceneData);
 ```
 
 Using the `HookResult` structure, you can control the flow of the original function. For example, to entirely skip calling the original function and return early, you can do the following:

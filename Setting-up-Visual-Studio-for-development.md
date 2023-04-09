@@ -13,7 +13,7 @@ In order to be able to easily build, install, and debug the game with the SDK / 
 > **NOTE**
 > This is not needed if you generated a project using the mod generator.
 
-In order to be able to debug the game alongside the SDK / your mod, you must create a launch configuration for Visual Studio. First, create a `.vs` folder in the project folder (if one doesn't already exist). Then, copy one of the sample `launch.vs.json-epic_sample` or `launch.vs.json-steam_sample` files from this repository into `.vs/launch.vs.json` based on your game's platform (don't forget to remove the sample extension). Open the copied file, and ensure that `exe` is pointing to your game's executable.
+In order to be able to debug the game alongside the SDK / your mod, you must create a launch configuration for Visual Studio. First, create a `.vs` folder in the project folder (if one doesn't already exist). Then, copy one of the sample `launch.vs.json-epic_sample` or `launch.vs.json-steam_sample` files from this repository into `.vs/launch.vs.json` based on your game's platform (don't forget to remove the sample extension). Open the copied file, and ensure that `exe` is pointing to your game's executable and `cwd` to your game's installation folder.
 
 ## 4. Open the project in Visual Studio.
 

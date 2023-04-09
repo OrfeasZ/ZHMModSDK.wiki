@@ -1,12 +1,10 @@
-# Making mods with the SDK
-
 ## Prerequisites
 
 In order to make mods with the SDK, knowledge of C++ is required. You will also need to have Visual Studio 2022 (any edition) with the C++ and game development workloads, and git, installed.
 
 ## 1. Creating a new mod project.
 
-You can easily create a new ZHMModSDK mod by using the online mod generator. Simply visit [this page](), select your platform, enter the details of your mod, and press the "generate mod project" button. This will generate and download a zip file containing a git repository with your new mod project. Extract the zip file to a location of your choice.
+You can easily create a new ZHMModSDK mod by using the online mod generator. Simply visit [this page](https://zhmmod.ptlm.workers.dev/), select your platform, enter the details of your mod, and press the "generate mod project" button. This will generate and download a zip file containing a git repository with your new mod project. Extract the zip file to a location of your choice.
 
 After extracting it, you must initialize the submodules in the repository by opening a terminal in the project's root directory and running the following command:
 

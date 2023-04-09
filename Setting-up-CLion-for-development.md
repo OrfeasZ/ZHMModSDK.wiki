@@ -1,20 +1,20 @@
 ## Setting up CLion for development
 
-### 1. Open the project directory in CLion.
+### 1. Create the `CMakeUserPresets.json` file.
+
+In order to be able to easily build, install, and debug the game with the SDK / your mod, you need to create a `CMakeUserPresets.json` file that points to your game's installation directory. Two sample preset files are provided in this repository as `CMakeUserPreses.json-epic_sample` and `CMakeUserPresets.json-steam_sample` for Epic Games Store and Steam users respectively. Copy one of these files to `CMakeUserPresets.json`, open it, and ensure that `GAME_INSTALL_PATH` is pointing to the directory where your game is installed.
+
+### 2. Open the project directory in CLion.
 
 After opening the project, you might get prompted to select which profiles you want to use. Select the `Debug` profile and disable it.
 
 ![Disable the Debug profile in the Open Project Wizard](https://i.nofate.me/9hNPUJP5x1Igt0rPLDHNlLN.png)
 
-### 2. Ensure your toolchain is set up correctly.
+### 3. Ensure your toolchain is set up correctly.
 
 Go to `File > Settings > Build, Execution, Deployment > Toolchains` and ensure that you have a `Visual Studio` toolchain as the default and that its architecture is set to `amd64`.
 
 ![Toolchain Settings](https://i.nofate.me/sgYOWDmAT2onZ9x9v5sZ58o.png)
-
-### 3. Create the `CMakeUserPresets.json` file.
-
-In order to be able to easily build, install, and debug the game with the SDK / your mod, you need to create a `CMakeUserPresets.json` file that points to your game's installation directory. Two sample preset files are provided in this repository as `CMakeUserPreses.json-epic_sample` and `CMakeUserPresets.json-steam_sample` for Epic Games Store and Steam users respectively. Copy one of these files to `CMakeUserPresets.json`, open it, and ensure that `GAME_INSTALL_PATH` is pointing to the directory where your game is installed.
 
 ### 4. Enable the CMake profiles.
 

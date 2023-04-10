@@ -1,5 +1,11 @@
 If you're trying to develop an out-of-tree mod (ie. a mod that's not part of the main SDK repository) with a local copy of the SDK instead of the prebuilt release, you're at the right place!
 
+**!! WARNING !!**
+
+**Mods built with local copies of the SDK should NOT be distributed, as they will most likely NOT be compatible with the official published releases of the SDK and will result in crashes or other incompatibilities.**
+
+**!! WARNING !!**
+
 ## 1. Get a local copy of the SDK.
 
 First of all, get a local copy of the SDK and set everything up as you would for regular SDK development, by following [this guide](https://github.com/OrfeasZ/ZHMModSDK/wiki/Building-&-debugging-the-SDK).
@@ -37,3 +43,4 @@ The simplest way to set this variable is by opening your `CMakeUserPresets.json`
     ]
 }
 ```
+

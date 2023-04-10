@@ -36,3 +36,4 @@ The simplest way to set this variable is by opening your `CMakeUserPresets.json`
         }
     ]
 }
+```

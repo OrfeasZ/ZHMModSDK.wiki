@@ -14,7 +14,7 @@ First of all, get a local copy of the SDK and set everything up as you would for
 
 After you've set up the SDK, you must set the `ZHMMODSDK_DIR` CMake variable in your mod project to point to the folder your local SDK repository copy is at. This will make it so instead of downloading the prebuilt release from the internet, it will instead build your local copy of the SDK and use that. It will also automatically re-build it every time you modify it.
 
-The simplest way to set this variable is by opening your `CMakeUserPresets.json` (if you don't have one see [this guide]() on how to create one), and adding it inside your `cacheVariables` like so:
+The simplest way to set this variable is by opening your `CMakeUserPresets.json` (if you don't have one see [this guide](https://github.com/OrfeasZ/ZHMModSDK/wiki/Setting-up-Visual-Studio-for-development#2-create-the-cmakeuserpresetsjson-file) on how to create one), and adding it inside your `cacheVariables` like so:
 
 ```json
 {

@@ -22,7 +22,7 @@ After you've entered the shell, run `./cmake/scripts/fetch-xwin.sh` to download 
 
 ## 4. Open the project with CLion
 
-From inside your nix shell, run CLion (e.g. by running `~/.local/share/JetBrains/Toolbox/apps/clion/bin/clion` if you have a JetBrains Toolbox based setup). Keep in mind that if there's another instance of CLion running, you might need to close it.
+From inside your nix shell, run CLion (e.g. by running `~/.local/share/JetBrains/Toolbox/apps/clion/bin/clion` if you have a JetBrains Toolbox based setup). Keep in mind that if there's another instance of CLion running, you might need to close it first.
 
 The, open the project directory inside CLion. After opening the project, you might get prompted to select which profiles you want to use. Select the `Debug` profile and disable it, and then enable the two `Install` profiles.
 

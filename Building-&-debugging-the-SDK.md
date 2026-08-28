@@ -13,3 +13,5 @@ git clone --recurse-submodules git@github.com:OrfeasZ/ZHMModSDK.git
 > [**Setting up Visual Studio for development**](https://github.com/OrfeasZ/ZHMModSDK/wiki/Setting-up-Visual-Studio-for-development)
 
 > [**Setting up CLion for development**](https://github.com/OrfeasZ/ZHMModSDK/wiki/Setting-up-CLion-for-development)
+
+> [**Developing the SDK on Linux**](https://github.com/OrfeasZ/ZHMModSDK/wiki/Developing-the-SDK-on-Linux)

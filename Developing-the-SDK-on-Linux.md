@@ -1,3 +1,11 @@
+# WARNING!!
+
+**There's currently a [bug](https://bugs.winehq.org/show_bug.cgi?id=60247) in latest wine that will crash your game if you're focused on the external console window while the game starts up. Simply click away onto another window until this is resolved.**
+
+# WARNING!!
+
+---
+
 The SDK can be developed on Linux and cross-compiled to Windows. There are some caveats to this, as explained below.
 
 ## 1. Requirements

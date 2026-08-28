@@ -1,6 +1,6 @@
 # WARNING!!
 
-**There's currently a [bug](https://bugs.winehq.org/show_bug.cgi?id=60247) in latest wine that will crash your game if you're focused on the external console window while the game starts up. Simply click away onto another window until this is resolved.**
+**There's currently a [bug](https://bugs.winehq.org/show_bug.cgi?id=60247) in latest wine (11.11 or newer) that will crash your game if you're focused on the external console window while the game starts up. Simply click away onto another window until this is resolved.**
 
 # WARNING!!
 
